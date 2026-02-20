@@ -47,7 +47,7 @@ python main_FCH_estimate.py --modelPath <the uploaded deep learning model path> 
 ### 3. Forest carbon stock loss estimate demo
 1. In our research, we selected the Greenheart, China as the study area, and using Sentinel-1, Sentinel-2, Google Earth Embedding data, GEDI and very-high-resolution optical remote sensing images to estimate the carbon stock loss, and the result can be seen below:
    
-![forest change Tool V1.2](./image/CarbonStockloss.jpg)
+![forest change Tool V1.2](./image/CarbonStockLoss.jpg) 
 
 ### Reference
 if you think our work is usefull for you research, please cite it as：
